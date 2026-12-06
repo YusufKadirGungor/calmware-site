@@ -1,15 +1,83 @@
-<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Calmware — Calm, private, useful tools.</title><meta name="description" content="Calm, private, useful tools."><meta name="theme-color" content="#0B0D12">
-<link rel="stylesheet" href="/style.css"></head><body>
-<header><div class="wrap"><a class="brand" href="/">Calm<span>ware</span></a></div></header>
-<main><div class="wrap">
-<h1>Calmware — Calm, private, useful tools.</h1>
-<p>Small software that does one job well, keeps your data on your device and stays out of your way.</p>
-<div class="card"><span class="badge">Coming soon to Chrome Web Store</span>
-<h2>Followtrail</h2>
-<p>See who followed or unfollowed you on Instagram. Your data stays on your device, and it never asks for your password.</p>
-<a class="btn" href="/followtrail/">Learn more</a></div>
-</div></main>
-<footer><div class="wrap">© 2026 Calmware · <a href="/terms/">Terms</a> · <a href="/followtrail/privacy/">Privacy</a> · <a href="/refund/">Refund</a> · <a href="/contact/">Contact</a></div></footer>
-</body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calmware — Calm, private, useful tools.</title>
+<meta name="description" content="Calmware makes small, private browser tools. Local first, no tracking.">
+<meta name="theme-color" content="#0B0D12">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="site-header"><div class="container nav">
+<a class="brand" href="/" aria-label="Calmware home">
+  <svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#8FA8FF"/><path d="M7 19c3-5 6-5 9 0s6 5 9 0" fill="none" stroke="#0B0D12" stroke-width="2.6" stroke-linecap="round"/><circle cx="16" cy="11" r="2.4" fill="#0B0D12"/></svg>
+  <span>Calmware</span></a>
+<nav aria-label="Main"><a href="/followtrail/">Followtrail</a><a href="/followtrail/privacy/">Privacy</a><a href="/contact/">Contact</a></nav>
+</div></header>
+<main>
+
+<section class="hero"><div class="container hero-grid">
+  <div>
+    <p class="eyebrow">Independent software studio</p>
+    <h1>Calm, private,<br>useful tools.</h1>
+    <p class="lead">Small browser tools that do one job well. No accounts to create, no tracking, and your data stays on your own device.</p>
+    <div class="cta"><a class="btn primary" href="/followtrail/">Meet Followtrail</a><a class="btn ghost" href="#principles">Our principles</a></div>
+  </div>
+  <div class="mock" role="img" aria-label="Illustration of the Followtrail dashboard with example data">
+  <div class="mock-bar"><span></span><span></span><span></span><em>Followtrail</em></div>
+  <div class="mock-body">
+    <div class="mock-stats">
+      <div class="mstat"><small>Followers</small><b>1,284</b><i><span class="up">+6</span> <span class="down">−3</span></i></div>
+      <div class="mstat"><small>Following</small><b>412</b><i>since last scan</i></div>
+      <div class="mstat"><small>Not following back</small><b class="acc">27</b><i>from your lists</i></div>
+    </div>
+    <div class="mock-tl">
+      <div class="tl"><span class="dot o"></span><div><small>Today · 18:20</small><p><b>@alex.morgan</b> left the list</p></div></div>
+      <div class="tl"><span class="dot g"></span><div><small>Today · 18:20</small><p><b>@studio.nora</b> joined the list</p></div></div>
+      <div class="tl"><span class="dot b"></span><div><small>Yesterday</small><p><b>@sam_k</b> renamed to <b>@samkeller</b></p></div></div>
+      <div class="tl"><span class="dot y"></span><div><small>Dec 2</small><p><b>@jules.p</b> returned to the list</p></div></div>
+    </div>
+  </div>
+  <p class="mock-note">Example data</p>
+</div>
+</div></section>
+
+<section class="section"><div class="container">
+  <p class="eyebrow">Products</p>
+  <h2>What we make</h2>
+  <div class="products">
+    <a class="product" href="/followtrail/">
+      <div class="p-head"><span class="p-logo" aria-hidden="true">ft</span><div><h3>Followtrail</h3><span class="badge">Coming soon to Chrome Web Store</span></div></div>
+      <p>See how your Instagram followers and following lists change over time: who joined, who left, who came back and who changed their name. Everything stays in your browser.</p>
+      <span class="more">Learn more →</span>
+    </a>
+    <div class="product soon">
+      <div class="p-head"><span class="p-logo dim" aria-hidden="true">+</span><div><h3>More tools</h3><span class="badge dim">In the workshop</span></div></div>
+      <p>We are building more small, focused tools with the same rules: local first, honest, and quiet.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="section" id="principles"><div class="container">
+  <p class="eyebrow">Principles</p>
+  <h2>How every Calmware tool works</h2>
+  <div class="grid4">
+    <div class="card"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span><h3>Local first</h3><p>Your data is stored on your device. We do not run servers that collect it.</p></div>
+    <div class="card"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M17 6l3 3"/></svg></span><h3>No passwords</h3><p>Our tools never ask for the passwords of the services you use them with.</p></div>
+    <div class="card"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 3l18 18"/><path d="M10.6 6.1A10 10 0 0 1 12 6c5 0 9 6 9 6a17 17 0 0 1-3 3.6M6.3 7.5A17 17 0 0 0 3 12s4 6 9 6a9 9 0 0 0 3.5-.7"/></svg></span><h3>No tracking</h3><p>No ads, no analytics, no telemetry. We do not sell or share data.</p></div>
+    <div class="card"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3v18M5 7h14M5 7l-3 7a3 3 0 0 0 6 0zM19 7l-3 7a3 3 0 0 0 6 0z"/></svg></span><h3>Honest by design</h3><p>We show what we actually know and say clearly what we cannot know.</p></div>
+  </div>
+</div></section>
+
+</main>
+<footer class="site-footer"><div class="container foot">
+<div class="foot-brand"><a class="brand" href="/" aria-label="Calmware home">
+  <svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#8FA8FF"/><path d="M7 19c3-5 6-5 9 0s6 5 9 0" fill="none" stroke="#0B0D12" stroke-width="2.6" stroke-linecap="round"/><circle cx="16" cy="11" r="2.4" fill="#0B0D12"/></svg>
+  <span>Calmware</span></a><p>Calm, private, useful tools.</p></div>
+<nav aria-label="Legal"><a href="/terms/">Terms</a><a href="/followtrail/privacy/">Privacy</a><a href="/refund/">Refund</a><a href="/contact/">Contact</a></nav>
+<p class="copy">© 2026 Calmware · Calmware products are independent and not affiliated with Instagram or Meta.</p>
+</div></footer>
+</body>
+</html>
