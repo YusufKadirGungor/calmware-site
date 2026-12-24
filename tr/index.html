@@ -11,19 +11,13 @@
 <link rel="alternate" hreflang="tr" href="https://calmware.app/tr/">
 <link rel="alternate" hreflang="x-default" href="https://calmware.app/">
 <link rel="stylesheet" href="/style.css">
-<style>
-.ws-slots{display:grid;gap:12px;padding:18px}
-.ws-slot{display:flex;align-items:center;gap:14px;padding:16px;border:1px dashed var(--b2);border-radius:14px;background:rgba(255,255,255,.015)}
-.ws-ic{width:42px;height:42px;border-radius:12px;background:var(--b);flex:none}
-.ws-lines{flex:1;display:grid;gap:8px}.ws-lines i{display:block;height:9px;border-radius:5px;background:var(--b)}.ws-lines i:last-child{width:60%;opacity:.6}
-.ws-tag{font-size:12px;font-weight:600;color:var(--a);border:1px solid rgba(143,168,255,.35);padding:4px 10px;border-radius:999px;white-space:nowrap}
-.products.one{grid-template-columns:1fr}
-</style>
 </head>
 <body>
 <header class="site-header"><div class="container nav">
-<a class="brand" href="/tr/" aria-label="Calmware ana sayfa"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#8FA8FF"/><path d="M13 24c6.3-6 12.7-6 19 0s12.7 6 19 0" fill="none" stroke="#0B0D12" stroke-width="4.5" stroke-linecap="round"/><path d="M13 34c6.3-6 12.7-6 19 0s12.7 6 19 0" fill="none" stroke="#0B0D12" stroke-width="4.5" stroke-linecap="round" opacity=".65"/><path d="M13 44c6.3-6 12.7-6 19 0s12.7 6 19 0" fill="none" stroke="#0B0D12" stroke-width="4.5" stroke-linecap="round" opacity=".35"/></svg><span>Calmware</span></a>
-<div class="nav-right"><nav aria-label="Ana menü"><a href="/tr/#principles">İlkeler</a><a href="/tr/contact/">İletişim</a></nav>
+<a class="brand" href="/tr/" aria-label="Calmware ana sayfa">
+  <svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#8FA8FF"/><path d="M13 24c6.3-6 12.7-6 19 0s12.7 6 19 0" fill="none" stroke="#0B0D12" stroke-width="4.5" stroke-linecap="round"/><path d="M13 34c6.3-6 12.7-6 19 0s12.7 6 19 0" fill="none" stroke="#0B0D12" stroke-width="4.5" stroke-linecap="round" opacity=".65"/><path d="M13 44c6.3-6 12.7-6 19 0s12.7 6 19 0" fill="none" stroke="#0B0D12" stroke-width="4.5" stroke-linecap="round" opacity=".35"/></svg>
+  <span>Calmware</span></a>
+<div class="nav-right"><nav aria-label="Ana menü"><a href="/tr/followtrail/">Followtrail</a><a href="/tr/rehber/">Rehberler</a><a href="/tr/followtrail/privacy/">Gizlilik</a><a href="/tr/contact/">İletişim</a></nav>
 <div class="lang" role="group" aria-label="Dil"><a href="/" hreflang="en" lang="en">EN</a><a href="/tr/" hreflang="tr" lang="tr" aria-current="true">TR</a></div></div>
 </div></header>
 <main>
@@ -33,21 +27,34 @@
     <p class="eyebrow">Bağımsız yazılım stüdyosu</p>
     <h1>Sakin, gizli,<br>işe yarar araçlar.</h1>
     <p class="lead">Tek bir işi iyi yapan küçük tarayıcı araçları. Hesap açmak yok, takip yok; verileriniz kendi cihazınızda kalır.</p>
-    <div class="cta"><a class="btn primary" href="#principles">İlkelerimiz</a><a class="btn ghost" href="/tr/contact/">Bize yazın</a></div>
+    <div class="cta"><a class="btn primary" href="/tr/followtrail/">Followtrail'i tanıyın</a><a class="btn ghost" href="#principles">İlkelerimiz</a></div>
   </div>
-  <div class="mock" aria-hidden="true">
-    <div class="mock-bar"><span></span><span></span><span></span><em>Atölyede</em></div>
-    <div class="ws-slots"><div class="ws-slot"><span class="ws-ic"></span><span class="ws-lines"><i></i><i></i></span><span class="ws-tag">Yakında</span></div><div class="ws-slot"><span class="ws-ic"></span><span class="ws-lines"><i></i><i></i></span><span class="ws-tag">Yakında</span></div><div class="ws-slot"><span class="ws-ic"></span><span class="ws-lines"><i></i><i></i></span><span class="ws-tag">Yakında</span></div></div>
+  <div class="mock" role="img" aria-label="Örnek verilerle Followtrail panelinin görseli">
+  <div class="mock-bar"><span></span><span></span><span></span><em>Followtrail</em></div>
+  <div class="mock-body">
+    <div class="mock-stats">
+      <div class="mstat"><small>Takipçi</small><b>1.284</b><i><span class="up">+6</span> <span class="down">−3</span></i></div>
+      <div class="mstat"><small>Takip edilen</small><b>412</b><i>son taramadan beri</i></div>
+      <div class="mstat"><small>Geri takip etmeyen</small><b class="acc">27</b><i>listelerinden</i></div>
+    </div>
+    <div class="mock-tl"><div class="tl"><span class="dot o"></span><div><small>Bugün · 18:20</small><p><b>@alex.morgan</b> listeden ayrıldı</p></div></div><div class="tl"><span class="dot g"></span><div><small>Bugün · 18:20</small><p><b>@studio.nora</b> listeye eklendi</p></div></div><div class="tl"><span class="dot b"></span><div><small>Dün</small><p><b>@sam_k</b> adını <b>@samkeller</b> yaptı</p></div></div><div class="tl"><span class="dot y"></span><div><small>2 Ara</small><p><b>@jules.p</b> listeye geri döndü</p></div></div></div>
   </div>
+  <p class="mock-note">Örnek veri</p>
+</div>
 </div></section>
 <section class="section"><div class="container">
   <p class="eyebrow">Ürünler</p>
-  <h2>Neler hazırlıyoruz</h2>
-  <div class="products one">
-    <a class="product" href="/tr/contact/">
-      <div class="p-head"><span class="p-logo" aria-hidden="true">+</span><div><h3>Yeni araçlar yolda</h3><span class="badge">Atölyede</span></div></div>
-      <p>Tek bir işi iyi yapan küçük tarayıcı araçları hazırlıyoruz. Hepsi aynı kurallara uyacak: önce cihazınız, dürüstlük ve sakinlik. İlki hazır olduğunda haber almak ister misiniz? Bize yazın.</p>
+  <h2>Neler yapıyoruz</h2>
+  <div class="products">
+    <a class="product" href="/tr/followtrail/">
+      <div class="p-head"><span class="p-logo" aria-hidden="true"><svg viewBox="0 0 64 64" width="48" height="48"><rect width="64" height="64" rx="16" fill="#8FA8FF"/><path d="M16 20h32" stroke="#0B0D12" stroke-width="7" stroke-linecap="round"/><path d="M16 32h18" stroke="#fff" stroke-width="7" stroke-linecap="round"/><path d="M16 44h25" stroke="#0B0D12" stroke-width="7" stroke-linecap="round" opacity=".55"/></svg></span><div><h3>Followtrail</h3><span class="badge">Chrome Web Mağazası'nda</span></div></div>
+      <p>Instagram takipçi ve takip edilen listelerinizin zamanla nasıl değiştiğini görün: kim eklendi, kim ayrıldı, kim geri döndü, kim adını değiştirdi. Her şey tarayıcınızda kalır.</p>
+      <span class="more">Daha fazlası →</span>
     </a>
+    <div class="product soon">
+      <div class="p-head"><span class="p-logo dim" aria-hidden="true">+</span><div><h3>Diğer araçlar</h3><span class="badge dim">Atölyede</span></div></div>
+      <p>Aynı kurallarla yeni küçük araçlar hazırlıyoruz: önce cihazınız, dürüstlük ve sakinlik.</p>
+    </div>
   </div>
 </div></section>
 <section class="section" id="principles"><div class="container">
@@ -58,9 +65,11 @@
 
 </main>
 <footer class="site-footer"><div class="container foot">
-<div class="foot-brand"><a class="brand" href="/tr/" aria-label="Calmware ana sayfa"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#8FA8FF"/><path d="M13 24c6.3-6 12.7-6 19 0s12.7 6 19 0" fill="none" stroke="#0B0D12" stroke-width="4.5" stroke-linecap="round"/><path d="M13 34c6.3-6 12.7-6 19 0s12.7 6 19 0" fill="none" stroke="#0B0D12" stroke-width="4.5" stroke-linecap="round" opacity=".65"/><path d="M13 44c6.3-6 12.7-6 19 0s12.7 6 19 0" fill="none" stroke="#0B0D12" stroke-width="4.5" stroke-linecap="round" opacity=".35"/></svg><span>Calmware</span></a><p>Sakin, gizliliğe saygılı, işe yarar araçlar.</p></div>
-<nav aria-label="Yasal"><a href="/tr/terms/">Şartlar</a><a href="/tr/privacy/">Gizlilik</a><a href="/tr/contact/">İletişim</a></nav>
-<p class="copy">© 2026 Calmware</p>
+<div class="foot-brand"><a class="brand" href="/tr/" aria-label="Calmware ana sayfa">
+  <svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#8FA8FF"/><path d="M13 24c6.3-6 12.7-6 19 0s12.7 6 19 0" fill="none" stroke="#0B0D12" stroke-width="4.5" stroke-linecap="round"/><path d="M13 34c6.3-6 12.7-6 19 0s12.7 6 19 0" fill="none" stroke="#0B0D12" stroke-width="4.5" stroke-linecap="round" opacity=".65"/><path d="M13 44c6.3-6 12.7-6 19 0s12.7 6 19 0" fill="none" stroke="#0B0D12" stroke-width="4.5" stroke-linecap="round" opacity=".35"/></svg>
+  <span>Calmware</span></a><p>Sakin, gizliliğe saygılı, işe yarar araçlar.</p></div>
+<nav aria-label="Yasal"><a href="/tr/terms/">Şartlar</a><a href="/tr/followtrail/privacy/">Gizlilik</a><a href="/tr/refund/">İade</a><a href="/tr/contact/">İletişim</a></nav>
+<p class="copy">© 2026 Calmware · Calmware ürünleri bağımsızdır; Instagram veya Meta ile bağlantılı değildir.</p>
 </div></footer>
 </body>
 </html>

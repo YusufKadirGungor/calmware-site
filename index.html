@@ -11,19 +11,13 @@
 <link rel="alternate" hreflang="tr" href="https://calmware.app/tr/">
 <link rel="alternate" hreflang="x-default" href="https://calmware.app/">
 <link rel="stylesheet" href="/style.css">
-<style>
-.ws-slots{display:grid;gap:12px;padding:18px}
-.ws-slot{display:flex;align-items:center;gap:14px;padding:16px;border:1px dashed var(--b2);border-radius:14px;background:rgba(255,255,255,.015)}
-.ws-ic{width:42px;height:42px;border-radius:12px;background:var(--b);flex:none}
-.ws-lines{flex:1;display:grid;gap:8px}.ws-lines i{display:block;height:9px;border-radius:5px;background:var(--b)}.ws-lines i:last-child{width:60%;opacity:.6}
-.ws-tag{font-size:12px;font-weight:600;color:var(--a);border:1px solid rgba(143,168,255,.35);padding:4px 10px;border-radius:999px;white-space:nowrap}
-.products.one{grid-template-columns:1fr}
-</style>
 </head>
 <body>
 <header class="site-header"><div class="container nav">
-<a class="brand" href="/" aria-label="Calmware home"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#8FA8FF"/><path d="M13 24c6.3-6 12.7-6 19 0s12.7 6 19 0" fill="none" stroke="#0B0D12" stroke-width="4.5" stroke-linecap="round"/><path d="M13 34c6.3-6 12.7-6 19 0s12.7 6 19 0" fill="none" stroke="#0B0D12" stroke-width="4.5" stroke-linecap="round" opacity=".65"/><path d="M13 44c6.3-6 12.7-6 19 0s12.7 6 19 0" fill="none" stroke="#0B0D12" stroke-width="4.5" stroke-linecap="round" opacity=".35"/></svg><span>Calmware</span></a>
-<div class="nav-right"><nav aria-label="Main"><a href="/#principles">Principles</a><a href="/contact/">Contact</a></nav>
+<a class="brand" href="/" aria-label="Calmware home">
+  <svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#8FA8FF"/><path d="M13 24c6.3-6 12.7-6 19 0s12.7 6 19 0" fill="none" stroke="#0B0D12" stroke-width="4.5" stroke-linecap="round"/><path d="M13 34c6.3-6 12.7-6 19 0s12.7 6 19 0" fill="none" stroke="#0B0D12" stroke-width="4.5" stroke-linecap="round" opacity=".65"/><path d="M13 44c6.3-6 12.7-6 19 0s12.7 6 19 0" fill="none" stroke="#0B0D12" stroke-width="4.5" stroke-linecap="round" opacity=".35"/></svg>
+  <span>Calmware</span></a>
+<div class="nav-right"><nav aria-label="Main"><a href="/followtrail/">Followtrail</a><a href="/guides/">Guides</a><a href="/followtrail/privacy/">Privacy</a><a href="/contact/">Contact</a></nav>
 <div class="lang" role="group" aria-label="Language"><a href="/" hreflang="en" lang="en" aria-current="true">EN</a><a href="/tr/" hreflang="tr" lang="tr">TR</a></div></div>
 </div></header>
 <main>
@@ -33,21 +27,34 @@
     <p class="eyebrow">Independent software studio</p>
     <h1>Calm, private,<br>useful tools.</h1>
     <p class="lead">Small browser tools that do one job well. No accounts to create, no tracking, and your data stays on your own device.</p>
-    <div class="cta"><a class="btn primary" href="#principles">Our principles</a><a class="btn ghost" href="/contact/">Get in touch</a></div>
+    <div class="cta"><a class="btn primary" href="/followtrail/">Meet Followtrail</a><a class="btn ghost" href="#principles">Our principles</a></div>
   </div>
-  <div class="mock" aria-hidden="true">
-    <div class="mock-bar"><span></span><span></span><span></span><em>In the workshop</em></div>
-    <div class="ws-slots"><div class="ws-slot"><span class="ws-ic"></span><span class="ws-lines"><i></i><i></i></span><span class="ws-tag">Coming soon</span></div><div class="ws-slot"><span class="ws-ic"></span><span class="ws-lines"><i></i><i></i></span><span class="ws-tag">Coming soon</span></div><div class="ws-slot"><span class="ws-ic"></span><span class="ws-lines"><i></i><i></i></span><span class="ws-tag">Coming soon</span></div></div>
+  <div class="mock" role="img" aria-label="Illustration of the Followtrail dashboard with example data">
+  <div class="mock-bar"><span></span><span></span><span></span><em>Followtrail</em></div>
+  <div class="mock-body">
+    <div class="mock-stats">
+      <div class="mstat"><small>Followers</small><b>1,284</b><i><span class="up">+6</span> <span class="down">−3</span></i></div>
+      <div class="mstat"><small>Following</small><b>412</b><i>since last scan</i></div>
+      <div class="mstat"><small>Not following back</small><b class="acc">27</b><i>from your lists</i></div>
+    </div>
+    <div class="mock-tl"><div class="tl"><span class="dot o"></span><div><small>Today · 18:20</small><p><b>@alex.morgan</b> left the list</p></div></div><div class="tl"><span class="dot g"></span><div><small>Today · 18:20</small><p><b>@studio.nora</b> joined the list</p></div></div><div class="tl"><span class="dot b"></span><div><small>Yesterday</small><p><b>@sam_k</b> renamed to <b>@samkeller</b></p></div></div><div class="tl"><span class="dot y"></span><div><small>Dec 2</small><p><b>@jules.p</b> returned to the list</p></div></div></div>
   </div>
+  <p class="mock-note">Example data</p>
+</div>
 </div></section>
 <section class="section"><div class="container">
   <p class="eyebrow">Products</p>
-  <h2>What we are making</h2>
-  <div class="products one">
-    <a class="product" href="/contact/">
-      <div class="p-head"><span class="p-logo" aria-hidden="true">+</span><div><h3>New tools on the way</h3><span class="badge">In the workshop</span></div></div>
-      <p>We are building small, focused browser tools. Each one will follow the same rules: local first, honest and quiet. Want to hear when the first one is ready? Write to us.</p>
+  <h2>What we make</h2>
+  <div class="products">
+    <a class="product" href="/followtrail/">
+      <div class="p-head"><span class="p-logo" aria-hidden="true"><svg viewBox="0 0 64 64" width="48" height="48"><rect width="64" height="64" rx="16" fill="#8FA8FF"/><path d="M16 20h32" stroke="#0B0D12" stroke-width="7" stroke-linecap="round"/><path d="M16 32h18" stroke="#fff" stroke-width="7" stroke-linecap="round"/><path d="M16 44h25" stroke="#0B0D12" stroke-width="7" stroke-linecap="round" opacity=".55"/></svg></span><div><h3>Followtrail</h3><span class="badge">Available on Chrome Web Store</span></div></div>
+      <p>See how your Instagram followers and following lists change over time: who joined, who left, who came back and who changed their name. Everything stays in your browser.</p>
+      <span class="more">Learn more →</span>
     </a>
+    <div class="product soon">
+      <div class="p-head"><span class="p-logo dim" aria-hidden="true">+</span><div><h3>More tools</h3><span class="badge dim">In the workshop</span></div></div>
+      <p>We are building more small, focused tools with the same rules: local first, honest, and quiet.</p>
+    </div>
   </div>
 </div></section>
 <section class="section" id="principles"><div class="container">
@@ -58,9 +65,11 @@
 
 </main>
 <footer class="site-footer"><div class="container foot">
-<div class="foot-brand"><a class="brand" href="/" aria-label="Calmware home"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#8FA8FF"/><path d="M13 24c6.3-6 12.7-6 19 0s12.7 6 19 0" fill="none" stroke="#0B0D12" stroke-width="4.5" stroke-linecap="round"/><path d="M13 34c6.3-6 12.7-6 19 0s12.7 6 19 0" fill="none" stroke="#0B0D12" stroke-width="4.5" stroke-linecap="round" opacity=".65"/><path d="M13 44c6.3-6 12.7-6 19 0s12.7 6 19 0" fill="none" stroke="#0B0D12" stroke-width="4.5" stroke-linecap="round" opacity=".35"/></svg><span>Calmware</span></a><p>Calm, private, useful tools.</p></div>
-<nav aria-label="Legal"><a href="/terms/">Terms</a><a href="/privacy/">Privacy</a><a href="/contact/">Contact</a></nav>
-<p class="copy">© 2026 Calmware</p>
+<div class="foot-brand"><a class="brand" href="/" aria-label="Calmware home">
+  <svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#8FA8FF"/><path d="M13 24c6.3-6 12.7-6 19 0s12.7 6 19 0" fill="none" stroke="#0B0D12" stroke-width="4.5" stroke-linecap="round"/><path d="M13 34c6.3-6 12.7-6 19 0s12.7 6 19 0" fill="none" stroke="#0B0D12" stroke-width="4.5" stroke-linecap="round" opacity=".65"/><path d="M13 44c6.3-6 12.7-6 19 0s12.7 6 19 0" fill="none" stroke="#0B0D12" stroke-width="4.5" stroke-linecap="round" opacity=".35"/></svg>
+  <span>Calmware</span></a><p>Calm, private, useful tools.</p></div>
+<nav aria-label="Legal"><a href="/terms/">Terms</a><a href="/followtrail/privacy/">Privacy</a><a href="/refund/">Refund</a><a href="/contact/">Contact</a></nav>
+<p class="copy">© 2026 Calmware · Calmware products are independent and not affiliated with Instagram or Meta.</p>
 </div></footer>
 </body>
 </html>
