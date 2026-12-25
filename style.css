@@ -157,3 +157,4 @@ details p{margin:0 0 18px;color:var(--m)}
 .guide-cta{margin-top:48px;padding:28px;border:1px solid var(--b);border-radius:18px;background:var(--s)}
 .guide-cta h2{margin:0 0 8px!important}.guide-cta p{margin:0 0 18px}
 .guide-cta .btn{color:#0B0D12}
+@media(max-width:560px){.nav-right nav{display:none}.lang a{padding-left:9px;padding-right:9px}}
